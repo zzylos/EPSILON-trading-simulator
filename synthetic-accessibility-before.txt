@@ -1,0 +1,5 @@
+- region "Survival surface":
+  - paragraph: Survival surface
+  - heading "Fee × Signal lag — 56% of 48 cells pass" [level=3]
+  - text: 1× 2× 3× 5× 8× 13× 21× 34× +0 +1 +2 +3 +4 +5
+  - paragraph: "Rows: Signal lag; columns: Fee. Teal passes the rule, orange fails it."
